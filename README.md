@@ -2,6 +2,9 @@
 
 An end-to-end quantitative trading, lakehouse data pipeline, and machine learning recommendation engine engineered specifically for the **Colombo Stock Exchange (CSE)**. 
 
+<img width="1535" height="697" alt="image" src="https://github.com/user-attachments/assets/7e84e2fb-fbe0-44f5-8ef1-e58ead402cd1" />
+
+
 The platform ingests live and historical market data, engineers 25+ technical and fundamental alpha factors, trains LightGBM models using purged chronological evaluation (LightGBM + TreeSHAP), and delivers transparent, risk-managed stock signals through an interactive React dashboard and high-performance FastAPI service.
 
 > **Free, Local & Self-Hosted** — Operates entirely on your own machine. Zero paid API keys, zero cloud vendor lock-in. Powered by PostgreSQL 16 + TimescaleDB (Medallion Lakehouse), Python 3.12, and React 18 + Tailwind CSS.
